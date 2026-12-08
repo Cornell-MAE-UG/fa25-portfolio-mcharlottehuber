@@ -70,13 +70,15 @@ safety factor for fatigue: 4.22
 
 2. Results from FEM calculation of base design. From the FEM find the maximum normal stress (anywhere) and deflection of the load point.
 
-![Figure 1]({{ '/assets/images/wrench-figure-1.png' | relative_url }})
+<div style="text-align:center; margin:1.5em 0;">
+  <img src="{{ '/assets/images/wrench-figure-1.png' | relative_url }}" alt="Figure 1" style="width:85%; max-width:600px; height:auto;">
+  <p style="font-size:0.9em; margin-top:0.5em;">Figure 1: maximum normal stress on base case torque wrench</p>
+</div>
 
-Figure 1: maximum normal stress on base case torque wrench
-
-![Figure 2]({{ '/assets/images/wrench-figure-2.png' | relative_url }})
-
-Figure 2: Max deflection of the point load:
+<div style="text-align:center; margin:1.5em 0;">
+  <img src="{{ '/assets/images/wrench-figure-2.png' | relative_url }}" alt="Figure 2" style="width:85%; max-width:600px; height:auto;">
+  <p style="font-size:0.9em; margin-top:0.5em;">Figure 2: Max deflection of the point load:</p>
+</div>
 
 ### 5.1.2 Questions
 
@@ -114,13 +116,15 @@ safety factor for fatigue: 1.53
 
 1. Image(s) of CAD model. Must show all key dimensions.
 
-![Figure 3]({{ '/assets/images/wrench-figure-3.png' | relative_url }})
+<div style="text-align:center; margin:1.5em 0;">
+  <img src="{{ '/assets/images/wrench-figure-3.png' | relative_url }}" alt="Figure 3" style="width:65%; max-width:480px; height:auto;">
+  <p style="font-size:0.9em; margin-top:0.5em;">Figure 3: Torque wrench drive CAD dimensions</p>
+</div>
 
-Figure 3: Torque wrench drive CAD dimensions
-
-![Figure 4]({{ '/assets/images/wrench-figure-4.png' | relative_url }})
-
-Figure 4: Torque wrench handle CAD dimensions
+<div style="text-align:center; margin:1.5em 0;">
+  <img src="{{ '/assets/images/wrench-figure-4.png' | relative_url }}" alt="Figure 4" style="width:65%; max-width:480px; height:auto;">
+  <p style="font-size:0.9em; margin-top:0.5em;">Figure 4: Torque wrench handle CAD dimensions</p>
+</div>
 
 2. Describe material used and its relevant mechanical properties.
 
@@ -138,35 +142,42 @@ Mechanical Properties of Aluminum 7075-T6
 
 3. Diagram communicating how loads and boundary conditions were applied to your FEM Model.
 
-![Figure 5]({{ '/assets/images/wrench-figure-5.png' | relative_url }})
+<div style="text-align:center; margin:1.5em 0;">
+  <img src="{{ '/assets/images/wrench-figure-5.png' | relative_url }}" alt="Figure 5" style="width:85%; max-width:600px; height:auto;">
+  <p style="font-size:0.9em; margin-top:0.5em;">Figure 5 : load on the wrench</p>
+</div>
 
-Figure 5 : load on the wrench
-
-![Figure 6](assets/images/wrench-figure-6.png)
-
-Figure 6: zero displacement boundary conditions applied
+<div style="text-align:center; margin:1.5em 0;">
+  <img src="{{ '/assets/images/wrench-figure-6.png' | relative_url }}" alt="Figure 6" style="width:85%; max-width:600px; height:auto;">
+  <p style="font-size:0.9em; margin-top:0.5em;">Figure 6: zero displacement boundary conditions applied</p>
+</div>
 
 4. Contour plot of maximum normal stress from FEM
 
-![Figure 7](assets/images/wrench-figure-7.png)
+<div style="text-align:center; margin:1.5em 0;">
+  <img src="{{ '/assets/images/wrench-figure-7.png' | relative_url }}" alt="Figure 7" style="width:85%; max-width:600px; height:auto;">
+  <p style="font-size:0.9em; margin-top:0.5em;">Figure 7: Maximum Normal Stress</p>
+</div>
 
-Figure 7: Maximum Normal Stress
+<div style="text-align:center; margin:1.5em 0;">
+  <img src="{{ '/assets/images/wrench-figure-8.png' | relative_url }}" alt="Figure 8" style="width:85%; max-width:600px; height:auto;">
+  <p style="font-size:0.9em; margin-top:0.5em;">Figure 8: Load Point deflection</p>
+</div>
 
-![Figure 8](assets/images/wrench-figure-8.png)
+<div style="text-align:center; margin:1.5em 0;">
+  <img src="{{ '/assets/images/wrench-figure-9.png' | relative_url }}" alt="Figure 9" style="width:85%; max-width:600px; height:auto;">
+  <p style="font-size:0.9em; margin-top:0.5em;">Figure 9: Safety factor for crack growth</p>
+</div>
 
-Figure 8: Load Point deflection
+<div style="text-align:center; margin:1.5em 0;">
+  <img src="{{ '/assets/images/wrench-figure-10.png' | relative_url }}" alt="Figure 10" style="width:85%; max-width:600px; height:auto;">
+  <p style="font-size:0.9em; margin-top:0.5em;">Figure 10: Safety factor for strength</p>
+</div>
 
-![Figure 9](assets/images/wrench-figure-9.png)
-
-Figure 9: Safety factor for crack growth
-
-![Figure 10](assets/images/wrench-figure-10.png)
-
-Figure 10: Safety factor for strength
-
-![Figure 11](assets/images/wrench-figure-11.png)
-
-Figure 11: safety factor for fatigue
+<div style="text-align:center; margin:1.5em 0;">
+  <img src="{{ '/assets/images/wrench-figure-11.png' | relative_url }}" alt="Figure 11" style="width:85%; max-width:600px; height:auto;">
+  <p style="font-size:0.9em; margin-top:0.5em;">Figure 11: safety factor for fatigue</p>
+</div>
 
 5. Summarize results from FEM calculation showing maximum normal stress (anywhere) and load point deflection.
 
@@ -178,9 +189,10 @@ In the FEM in the full model minimum safety factors between the attachment point
 
 locations below them due to the high stress concentration at transition points to the drive attachment.
 
-![Figure 12](assets/images/wrench-figure-12.png)
-
-Figure 12: Close-up of the FEM strength safety factor near the drive attachment. The minimum value of 0.915 occurs at the base of the square drive.
+<div style="text-align:center; margin:1.5em 0;">
+  <img src="{{ '/assets/images/wrench-figure-12.png' | relative_url }}" alt="Figure 12" style="width:85%; max-width:600px; height:auto;">
+  <p style="font-size:0.9em; margin-top:0.5em;">Figure 12: Close-up of the FEM strength safety factor near the drive attachment. The minimum value of 0.915 occurs at the base of the square drive.</p>
+</div>
 
 6. Give weight in lb, cost in USD and summarize recyclability, machinability and corrosion resistance of your design.
 
