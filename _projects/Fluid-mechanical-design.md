@@ -12,13 +12,13 @@ First we dissected the coffee machine and documented our progress, being careful
 
 
 ## Video 1, fluid mechanical teardown 
-
+https://www.youtube.com/shorts/qLBL3v_mm3A
 <div>
 <iframe width="100%" height="450" src="https://www.youtube.com/shorts/qLBL3v_mm3A" title="Video 1" frameborder="0" allowfullscreen></iframe>
 </div>
 
 ## Video 2, fluid mechanical dissection
-
+ttps://www.youtube.com/watch?v=ZSENMgkt6Io
 <div>
 <iframe width="100%" height="450" src="https://www.youtube.com/watch?v=ZSENMgkt6Io" title="Video 2" frameborder="0" allowfullscreen></iframe>
 </div>
