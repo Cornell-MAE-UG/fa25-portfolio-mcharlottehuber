@@ -17,6 +17,12 @@ image: /assets/images/damping-figure-01-01.png
 
 Abstract: In this report, we dissect and analyze a Genesis G series shock absorber. The Genesis G series are small body monotube coilover shocks designed for use on quarter-midget sized race cars. They consist of a nitrogen precharge reservoir and a fluid reservoir separated by a piston. The shock shaft and piston move through the fluid reservoir and compression and rebound damping are controlled via the tunable piston, shims stacks and bleed spacers.
 
+<div style="text-align:center; margin:1.5em 0;">
+  <img src="{{ '/assets/images/damping-figure-01-01.jpg' | relative_url }}" alt="Figure 1, image 1" style="width:46%; max-width:650px; height:auto; vertical-align:middle; margin:0.5%;">
+  <img src="{{ '/assets/images/damping-figure-01-02.png' | relative_url }}" alt="Figure 1, image 2" style="width:46%; max-width:650px; height:auto; vertical-align:middle; margin:0.5%;">
+  <p style="font-size:0.9em; margin-top:0.5em;"><em>Figure 1: Genesis G series shock and cross section</em></p>
+</div>
+
 ![Figure 1, image 1](/fa25-portfolio-mcharlottehuber/assets/images/damping-figure-01-01.jpg)
 
 ![Figure 1, image 2](/fa25-portfolio-mcharlottehuber/assets/images/damping-figure-01-02.png)
