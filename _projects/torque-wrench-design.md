@@ -8,6 +8,7 @@ image: /assets/images/function-graph.png
 
 [View the project]({{ '/assets/css/wrench.pdf' | relative_url }})
 
+<div style="text-align:center; margin:1.5em 0;"><img src="/fa25-portfolio-mcharlottehuber/assets/images/wrenchfigure1.png" alt="Deflection map over handle width and thickness" style="max-width:80%; height:auto;"><p style="margin-top:6px; font-size:0.9em;">
 
 5.1 The Baseline Design
 5.1.1 Results
@@ -28,7 +29,7 @@ safety factor for fatigue: 4.22
 
 2. Results from FEM calculation of base design. From the FEM find the maximum normal stress (anywhere) and deflection of the load point.
 
-<img width="2752" height="1045" alt="image" src="https://github.com/user-attachments/assets/images/wrench figure 1.png" />
+<img width="2752" height="1045" alt="image" src="https://github.com/user-attachments/assets/images/wrenchfigure1.png" />
 
 
 Figure 1: maximum normal dress on base case torque wrench
