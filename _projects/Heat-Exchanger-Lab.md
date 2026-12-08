@@ -7,12 +7,6 @@ image: /assets/images/heat-exchanger.png
 
 <a href="{{ '/assets/documents/Heat-exchanger-lab3.pdf' | relative_url }}" target="_blank" rel="noopener">lab (PDF)</a>
 
-
-<script>
-window.MathJax = {tex: {inlineMath: [['\\(', '\\)']], displayMath: [['$$','$$']]}};
-</script>
-<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
-
 ## Photo and schematic of the device
 
 <figure style="margin: 20px auto; text-align: center;">
@@ -48,63 +42,63 @@ In counter flow, the hot outlet temperature became lower than the cold outlet te
 
 ## Mass balance
 
-$$
-\dot{m}_{h,\mathrm{in}}=\dot{m}_{h,\mathrm{out}}=\dot{m}_h
-$$
+<div style="margin: 12px 0;">
+  <img src="{{ '/assets/images/heat-exchanger-equation-01.svg' | relative_url }}" alt="\dot{m}_{h,\mathrm{in}}=\dot{m}_{h,\mathrm{out}}=\dot{m}_h" style="width:162px; max-width:100%; height:auto;">
+</div>
 
-$$
-\dot{m}_{c,\mathrm{in}}=\dot{m}_{c,\mathrm{out}}=\dot{m}_c
-$$
+<div style="margin: 12px 0;">
+  <img src="{{ '/assets/images/heat-exchanger-equation-02.svg' | relative_url }}" alt="\dot{m}_{c,\mathrm{in}}=\dot{m}_{c,\mathrm{out}}=\dot{m}_c" style="width:157px; max-width:100%; height:auto;">
+</div>
 
 Assume equal mass flow rates because the same pump was used for the hot and cold reservoirs. Assume the pump has a flow rate of 450 L/h:
 
-$$
-\dot{m}_h=\dot{m}_c=0.125\ \mathrm{kg/s},\qquad \dot{V}=450\ \mathrm{L/h}
-$$
+<div style="margin: 12px 0;">
+  <img src="{{ '/assets/images/heat-exchanger-equation-03.svg' | relative_url }}" alt="\dot{m}_h=\dot{m}_c=0.125\ \mathrm{kg/s},\qquad \dot{V}=450\ \mathrm{L/h}" style="width:324px; max-width:100%; height:auto;">
+</div>
 
 ## Energy balance
 
-$$
-\dot{E}=\dot{Q}-\dot{W}+\sum_i\dot{m}_i\left(h_i+\frac{V_i^2}{2}+gz_i\right)-\sum_o\dot{m}_o\left(h_o+\frac{V_o^2}{2}+gz_o\right)
-$$
+<div style="margin: 12px 0;">
+  <img src="{{ '/assets/images/heat-exchanger-equation-04.svg' | relative_url }}" alt="\dot{E}=\dot{Q}-\dot{W}+\sum_i\dot{m}_i\left(h_i+\frac{V_i^2}{2}+gz_i\right)-\sum_o\dot{m}_o\left(h_o+\frac{V_o^2}{2}+gz_o\right)" style="width:519px; max-width:100%; height:auto;">
+</div>
 
 Assume steady state, incompressible water, negligible changes in kinetic and potential energy, no work crossing the heat exchanger control volume, and a constant specific heat capacity.
 
-$$
-\Delta PE=\Delta KE=0,\qquad \dot{W}=0,\qquad c_p=4184\ \mathrm{J/(kg\cdot K)}
-$$
+<div style="margin: 12px 0;">
+  <img src="{{ '/assets/images/heat-exchanger-equation-05.svg' | relative_url }}" alt="\Delta PE=\Delta KE=0,\qquad \dot{W}=0,\qquad c_p=4184\ \mathrm{J/(kg\cdot K)}" style="width:445px; max-width:100%; height:auto;">
+</div>
 
-$$
-0=\dot{m}_ch_{c,i}+\dot{m}_hh_{h,i}-\dot{m}_ch_{c,o}-\dot{m}_hh_{h,o}+\dot{Q}
-$$
+<div style="margin: 12px 0;">
+  <img src="{{ '/assets/images/heat-exchanger-equation-06.svg' | relative_url }}" alt="0=\dot{m}_ch_{c,i}+\dot{m}_hh_{h,i}-\dot{m}_ch_{c,o}-\dot{m}_hh_{h,o}+\dot{Q}" style="width:337px; max-width:100%; height:auto;">
+</div>
 
-$$
-\dot{Q}+\dot{m}_cc_p(T_{c,i}-T_{c,o})=\dot{m}_hc_p(T_{h,o}-T_{h,i})
-$$
+<div style="margin: 12px 0;">
+  <img src="{{ '/assets/images/heat-exchanger-equation-07.svg' | relative_url }}" alt="\dot{Q}+\dot{m}_cc_p(T_{c,i}-T_{c,o})=\dot{m}_hc_p(T_{h,o}-T_{h,i})" style="width:319px; max-width:100%; height:auto;">
+</div>
 
-$$
-\boxed{\dot{Q}=\dot{m}_hc_p(T_{h,o}-T_{h,i})+\dot{m}_cc_p(T_{c,o}-T_{c,i})}
-$$
+<div style="margin: 12px 0;">
+  <img src="{{ '/assets/images/heat-exchanger-equation-08.svg' | relative_url }}" alt="\boxed{\dot{Q}=\dot{m}_hc_p(T_{h,o}-T_{h,i})+\dot{m}_cc_p(T_{c,o}-T_{c,i})}" style="width:329px; max-width:100%; height:auto;">
+</div>
 
 ## Entropy balance
 
-$$
-\dot{S}=\sum\frac{\dot{Q}}{T_b}+\sum_i\dot{m}_is_i-\sum_o\dot{m}_os_o+\dot{\sigma},\qquad \dot{\sigma}\geq0
-$$
+<div style="margin: 12px 0;">
+  <img src="{{ '/assets/images/heat-exchanger-equation-09.svg' | relative_url }}" alt="\dot{S}=\sum\frac{\dot{Q}}{T_b}+\sum_i\dot{m}_is_i-\sum_o\dot{m}_os_o+\dot{\sigma},\qquad \dot{\sigma}\geq0" style="width:384px; max-width:100%; height:auto;">
+</div>
 
 Assume incompressible water, steady state and constant specific heat capacity. The assumed boundary temperature is:
 
-$$
-T_b=25^\circ\mathrm{C}\approx298\ \mathrm{K}
-$$
+<div style="margin: 12px 0;">
+  <img src="{{ '/assets/images/heat-exchanger-equation-10.svg' | relative_url }}" alt="T_b=25^\circ\mathrm{C}\approx298\ \mathrm{K}" style="width:156px; max-width:100%; height:auto;">
+</div>
 
-$$
-0=\dot{m}_cc_p\ln\left(\frac{T_{c,i}}{T_{c,o}}\right)+\dot{m}_hc_p\ln\left(\frac{T_{h,i}}{T_{h,o}}\right)+\dot{\sigma}+\sum\frac{\dot{Q}}{T_b}
-$$
+<div style="margin: 12px 0;">
+  <img src="{{ '/assets/images/heat-exchanger-equation-11.svg' | relative_url }}" alt="0=\dot{m}_cc_p\ln\left(\frac{T_{c,i}}{T_{c,o}}\right)+\dot{m}_hc_p\ln\left(\frac{T_{h,i}}{T_{h,o}}\right)+\dot{\sigma}+\sum\frac{\dot{Q}}{T_b}" style="width:396px; max-width:100%; height:auto;">
+</div>
 
-$$
-\boxed{\dot{\sigma}=\dot{m}_cc_p\ln\left(\frac{T_{c,o}}{T_{c,i}}\right)+\dot{m}_hc_p\ln\left(\frac{T_{h,o}}{T_{h,i}}\right)-\sum\frac{\dot{Q}}{T_b}}
-$$
+<div style="margin: 12px 0;">
+  <img src="{{ '/assets/images/heat-exchanger-equation-12.svg' | relative_url }}" alt="\boxed{\dot{\sigma}=\dot{m}_cc_p\ln\left(\frac{T_{c,o}}{T_{c,i}}\right)+\dot{m}_hc_p\ln\left(\frac{T_{h,o}}{T_{h,i}}\right)-\sum\frac{\dot{Q}}{T_b}}" style="width:376px; max-width:100%; height:auto;">
+</div>
 
 ## Results
 
