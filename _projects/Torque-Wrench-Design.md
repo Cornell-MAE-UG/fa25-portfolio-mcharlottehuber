@@ -71,22 +71,25 @@ safety factor for fatigue: 4.22
 2. Results from FEM calculation of base design. From the FEM find the maximum normal stress (anywhere) and deflection of the load point.
 
 <div style="text-align:center; margin:1.5em 0;">
-  <img src="{{ '/assets/images/wrench-figure-1.png' | relative_url }}" alt="Figure 1" style="width:85%; max-width:600px; height:auto;">
+  <img src="{{ '/assets/images/wrench-figure-1.jpeg' | relative_url }}" alt="Figure 1" style="width:85%; max-width:600px; height:auto;">
   <p style="font-size:0.9em; margin-top:0.5em;">Figure 1: maximum normal stress on base case torque wrench</p>
 </div>
 
 <div style="text-align:center; margin:1.5em 0;">
-  <img src="{{ '/assets/images/wrench-figure-2.png' | relative_url }}" alt="Figure 2" style="width:85%; max-width:600px; height:auto;">
+  <img src="{{ '/assets/images/wrench-figure-2.jpeg' | relative_url }}" alt="Figure 2" style="width:85%; max-width:600px; height:auto;">
   <p style="font-size:0.9em; margin-top:0.5em;">Figure 2: Max deflection of the point load:</p>
 </div>
 
 ### 5.1.2 Questions
 
-1. How do the FEM and hand calculated maximum normal stresses compare? If they differ significantly, why? The FEM gave a maximum tensile stress of 54.75 ksi and a maximum compressive stress of
+1. How do the FEM and hand calculated maximum normal stresses compare? If they differ significantly, why? 
 
--56.70 ksi in the z direction. This maximum tensile stress was 54% higher than the hand calculated bending stress of 35.56 ksi. Both of these peaks for the tensile and compressive stress are localized at the drive attachment, where the handle connects to the head. The hand calculation models the wrench as a uniform rectangular beam so it relates the nominal bending stress. The geometry and the way the drive is constrained to the handle could have produced the larger stress in the attachment areas. The max stress found in the handle with the probe tool was around 25 ksi which has a much lower difference between the hand calculations of 29.7%.
+The FEM predicted a maximum tensile normal stress of 119.52 ksi and a minimum compressive normal stress of −83.10 ksi in the global z-direction. The peak tensile stress was 236% higher than the hand-calculated maximum bending stress of 35.56 ksi. Figure 1 shows that both FEM stress extremes occur near the drive attachment, where the handle meets the head. The hand calculation models the wrench as a uniform rectangular beam and uses =Mc/I to calculate the nominal bending stress at the outer surface. The FEM includes the change in geometry at the drive attachment and the local effect of the support constraint. These features can concentrate stress near the junction and help explain why the FEM peak is much higher than the nominal bending stress.
 
-2. How do the FEM and hand calculated displacements compare? If they differ, why? The FEM gives a maximum displacement of .15579 in at the end of the handle, while the hand calculations gave a deflection of 0.421 in. With the same load applied the FEM was lower than the hand calculations by 63%. This means the FEM model is more stiff than the hand calculations. This could be because the hand calculations assumes a 16 in span from the applied load, while the FEM results could have some discrepancies between the location of the fixed support and the load application point due to the attachment of the drive onto the handle length. Also because the FEM model includes the drive geometry, which changes the cross section near the support and may increase the stiffness of the assembly.
+
+2. How do the FEM and hand calculated displacements compare? If they differ, why? 
+
+The FEM predicted a maximum total deformation of 0.46753 in at the loaded end of the handle, as shown in Figure 2. The hand calculation predicted a load-point deflection of 0.421 in. The FEM result was 0.04653 in higher, a difference of 11.1% relative to the hand calculation. The hand calculation assumes a uniform 16 in cantilever with a perfectly fixed end and calculates deflection in the loading direction. The FEM includes the actual drive geometry and support location, which can affect how the handle bends near the attachment. The FEM plot also reports the total displacement magnitude, so any motion in other directions contributes to the displayed value. The two deflections are considerably closer than the peak stresses because tip deflection depends on bending along the full handle, while the peak stress depends strongly on the local geometry and constraint at the drive attachment.
 
 ## 5.2 Your Design
 
@@ -199,6 +202,11 @@ locations below them due to the high stress concentration at transition points t
 Weight: 0.99lb
 
 Material cost: $2.83 Aluminium 7075-T6 is recyclable, has excellent corrosion resistance and good machinability.
+
+### Design Justification
+
+In the final design we replaced the baseline M42 steel with 7075-T6 aluminum and increased the handle length from 16 to 21 in. The aluminum’s lower Young’s modulus and the longer handle helped increase deflection, while changing the cross section from 0.45 × 0.50 in to 0.40 × 1.15 in reduced the hand-calculated bending stress from 35.56 to 19.57 ksi. We also added a 0.125 in fillet at the handle to drive the attachment point to reduce the local stress concentration in that area. The redesigned wrench weighed 0.99 lb, and the FEM predicted a load point deflection of 1.3466 in, which passes the needed 1.00 in minimum. The FEM safety factors fell below the targets near the drive attachment, but the measured probed handle stress factors met the strength, crack-growth, and fatigue safety-factor targets. In a future iteration, we would use hand calculations specific to that region of the drive handle-attachment to guide changes to its geometry.
+
 
 ### 5.2.2 Reflection
 
