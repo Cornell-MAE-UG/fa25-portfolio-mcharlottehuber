@@ -10,17 +10,17 @@ image: /assets/images/wrench-figure-8.png
 
 ## Design Requirements
 
-The objective of this project was to design a torque wrench capable of sustaining a fully reversed torque of ±600 in·lbf for 10⁵ loading cycles, while maximizing deflection and preventing failure due to yielding, crack growth, and fatigue.
+The objective of this project was to design a torque wrench capable of sustaining a fully reversed torque of ±600 in·lbf for 10⁵ loading cycles, while maximizing deflection and preventing failure due to yielding, crack growth, and fatigue. I ran through multiple designs, changing the material and dimensions using matlab code. Then I used autodesk fusion to CAD a model of the best design and created a Finite Element Model (FEM) of this design in ANSYS. Finally I compared the calculated results with the FEM. 
 
 | Design Parameter | Requirement |
 |---|---|
-| Rated torque, $T$ | $\pm 600 \text{ in}\cdot\text{lbf}$ |
-| Fatigue life, $N$ | $10^5$ cycles |
-| Minimum deflection, $\delta$ | $\geq 1.00 \text{ in}$ |
-| Safety factor for yielding, $X_o$ | $\geq 2.00$ |
-| Safety factor for crack growth, $X_K$ | $\geq 2.00$ |
-| Safety factor for fatigue, $X_S$ | $\geq 1.50$ |
-| Assumed crack depth, $a$ | $0.04 \text{ in}$ |
+| Rated torque, T | ±600 in·lbf |
+| Fatigue life, N | 10⁵ cycles |
+| Minimum deflection, δ | ≥ 1.00 in |
+| Safety factor for yielding, X<sub>o</sub> | ≥ 2.00 |
+| Safety factor for crack growth, X<sub>K</sub> | ≥ 2.00 |
+| Safety factor for fatigue, X<sub>S</sub> | ≥ 1.50 |
+| Assumed crack depth, a | 0.04 in |
 | Material selection | Unrestricted |
 
 ## Analytical Calculations
@@ -29,13 +29,13 @@ The wrench handle was modeled as a cantilever beam with a uniform rectangular cr
 
 | Parameter | Formula |
 |---|---|
-| Applied force | $\displaystyle F = \frac{T}{L}$ |
-| Second moment of area | $\displaystyle I = \frac{bh^3}{12}$ |
-| Maximum normal stress | $\displaystyle \sigma_{\max} = \frac{6T}{bh^2}$ |
-| Load point deflection | $\displaystyle \delta = \frac{FL^3}{3EI}$ |
-| Safety factor for yielding | $\displaystyle X_o = \frac{S_y}{\sigma_{\max}}$ |
-| Safety factor for crack growth | $\displaystyle X_K = \frac{K_{IC}}{Y\sigma_{\max}\sqrt{\pi a}}$ |
-| Safety factor for fatigue | $\displaystyle X_S = \frac{S_{\text{fatigue}}}{\sigma_{\max}}$ |
+| Applied force | F = T/L |
+| Second moment of area | I = bh³/12 |
+| Maximum normal stress | σ<sub>max</sub> = 6T/(bh²) |
+| Load point deflection | δ = FL³/(3EI) |
+| Safety factor for yielding | X<sub>o</sub> = S<sub>y</sub>/σ<sub>max</sub> |
+| Safety factor for crack growth | X<sub>K</sub> = K<sub>IC</sub>/(Yσ<sub>max</sub>√(πa)) |
+| Safety factor for fatigue | X<sub>S</sub> = S<sub>fatigue</sub>/σ<sub>max</sub> |
 
 For fully reversed loading, the mean stress is zero and the alternating stress equals the maximum tensile normal stress.
 
