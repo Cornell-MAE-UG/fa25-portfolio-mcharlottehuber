@@ -5,9 +5,9 @@ description: "Dissection of a Keurig coffe machine, analysing its fluid dynamic 
 image: /assets/images/keurig-cover.jpeg
 ---
 
-We are taking apart a keurig coffee machine and are going to explain in a video how it works with respect to fluid dynamics. I worked together with Kate Collard, Kathryn Moskal, Olivia Polsky and Constance Agerson. 
+We dissected a Keurig coffee machine and are going to explain in a video how it works with respect to fluid dynamics. I worked together with Kate Collard, Kathryn Moskal, Olivia Polsky and Constance Agerson. 
 
-First we dissected the coffee machine and documented our progress, being careful to understand every part we took apart. After doing the dissection we discussed our learnings in our group and made a teardown video using the pictures and videos we took while dissecting the coffee machine. For the video we all explained the part we took apart and then Constance did the voice over for the video. After we discussed all the parts, everyone picked a concept to explain. I was in charge of explaining how the speed increased due to the change in cross sectional area by the needle of the coffee machine and took measurements in order to do calculations on this part. Katie analysed the positive displacement pump, Kate analysed the losses in the pipes, Olivia analysed why this desing is the optimal design and Constance edited the video. 
+First we dissected the coffee machine and documented our progress, being careful to understand every part we took apart. After doing the dissection we discussed our findings in our group and made a teardown video using the pictures and videos we took while dissecting the coffee machine. For the video we all explained the part we took apart and then Constance did the voice over for the video. After we discussed all the parts, everyone picked a concept to explain. I was in charge of explaining how the speed increased due to the change in cross sectional area by the needle of the coffee machine and took measurements in order to do calculations on this part. Katie analysed the positive displacement pump, Kate analysed the losses in the pipes, Olivia analysed why this design is the optimal design and Constance edited the video. 
 
 
 
