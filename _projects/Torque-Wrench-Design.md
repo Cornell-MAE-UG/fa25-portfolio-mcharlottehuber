@@ -114,11 +114,11 @@ safety factor for fatigue: 1.53
 
 1. Image(s) of CAD model. Must show all key dimensions.
 
-![Figure 3](assets/images/wrench-figure-3.png)
+![Figure 3]({{ '/assets/images/wrench-figure-3.png' | relative_url }})
 
 Figure 3: Torque wrench drive CAD dimensions
 
-![Figure 4](assets/images/wrench-figure-4.png)
+![Figure 4]({{ '/assets/images/wrench-figure-4.png' | relative_url }})
 
 Figure 4: Torque wrench handle CAD dimensions
 
@@ -138,7 +138,7 @@ Mechanical Properties of Aluminum 7075-T6
 
 3. Diagram communicating how loads and boundary conditions were applied to your FEM Model.
 
-![Figure 5](assets/images/wrench-figure-5.png)
+![Figure 5]({{ '/assets/images/wrench-figure-5.png' | relative_url }})
 
 Figure 5 : load on the wrench
 
