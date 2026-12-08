@@ -5,15 +5,11 @@ permalink: /cv/
 ---
 ## Curriculum Vitae
 
-[Download my CV]({{ "/assets/Charlotte Huber CV.pdf" | https://onedrive.live.com/:w:/g/personal/2d88ed52694e9de1/IQAUw4A6fZttTo1FJNiV5L30AcBnUkRQHmYGsg50Jl6vwGo?rtime=wvIM0sF33kg&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3cvYy8yZDg4ZWQ1MjY5NGU5ZGUxL0lRQVV3NEE2Zlp0dFRvMUZKTmlWNUwzMEFjQm5Va1JRSG1ZR3NnNTBKbDZ2d0dv }}) in PDF format.
-
-
-**Email:** [mjh462@cornell.edu](mailto:netID@cornell.edu) | | | **Phone:** +1 607 697 5375
 
 ---
 
 #### Objective
-Aspiring engineering student with a strong foundation in CAD design and fabrication Passionate about airplanes and aerospace engineering and eager to apply my knowledge in real-world applications.
+Aspiring engineering student with a strong foundation in CAD, design and fabrication Passionate about airplanes and aerospace engineering and eager to apply my knowledge in real-world applications.
 
 ---
 # Charlotte Huber
@@ -21,7 +17,7 @@ Aspiring engineering student with a strong foundation in CAD design and fabricat
 Brussels, Belgium | Ithaca, New York  
 [mjh462@cornell.edu](mailto:mjh462@cornell.edu)
 
-<a href="{{ '/assets/documents/charlotte-huber-resume.pdf' | relative_url }}" target="_blank" rel="noopener">View résumé (PDF)</a>
+<a href="{{ '/assets/documents/charlotte-huber-resume.pdf' | relative_url }}" target="_blank" rel="noopener">download my CV (PDF)</a>
 
 ## EDUCATION
 
