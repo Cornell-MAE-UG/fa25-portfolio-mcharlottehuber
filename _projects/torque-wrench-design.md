@@ -40,11 +40,13 @@ The wrench handle was modeled as a cantilever beam with a uniform rectangular cr
 For fully reversed loading, the mean stress is zero and the alternating stress equals the maximum tensile normal stress.
 
 
+# Torque Wrench Materials HW
+
 ## 5.1 The Baseline Design
 
 ### 5.1.1 Results
 
-1. Results from hand calculation of base design showing maximum normal stress (any-where) and deflection of the load point. (calculated in Matlab)
+1. Results from hand calculation of base design showing maximum normal stress (any-where) and deflection of the load point.
 
 Material: M42 Steel
 
