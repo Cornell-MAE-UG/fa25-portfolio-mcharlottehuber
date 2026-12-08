@@ -1,12 +1,11 @@
 ---
 layout: project
-title: Fifty Shades of Damping
+title: Shock Absorber Analysis
 description: Dissection, dynamometer characterization, and quarter-car/half-car modeling of Genesis G-series shock absorbers.
 technologies: [MATLAB, Shock Dynamometer, Vehicle Dynamics, Mechanical Dissection]
 image: /assets/images/damping-figure-02-02.jpg
 ---
 
-# Fifty Shades of Damping
 **MAE 3260 Final Group Work — Exploring a System of Interest**
 
 **Topic:** Shock Absorbers
