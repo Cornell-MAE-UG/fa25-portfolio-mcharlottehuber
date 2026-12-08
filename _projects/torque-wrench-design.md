@@ -6,6 +6,9 @@ technologies: [MATLAB, ANSYS FEM, autodesk fusion]
 image: /assets/images/function-graph.png
 ---
 
+[View the project]({{ '/assets/css/wrench.pdf' | relative_url }})
+
+
 5.1 The Baseline Design
 5.1.1 Results
 1. Results from hand calculation of base design showing maximum normal stress (any-where) and deflection of the load point.
