@@ -46,7 +46,7 @@ For fully reversed loading, the mean stress is zero and the alternating stress e
 
 ### 5.1.1 Results
 
-1. Results from hand calculation of base design showing maximum normal stress (any-where) and deflection of the load point.
+1. Results from hand calculation of base design showing maximum normal stress (anywhere) and deflection of the load point. (calculated in Matlab)
 
 Material: M42 Steel
 
@@ -92,7 +92,7 @@ safety factor for fatigue: 4.22
 
 ### 5.2.1 Results
 
-Hand calculations for our design
+Hand calculations for our design (iterated calculations for different desings in Matlab, the design we chose was the best one out of all the iterations we performed)
 
 Material: Aluminum 7075-T6
 
