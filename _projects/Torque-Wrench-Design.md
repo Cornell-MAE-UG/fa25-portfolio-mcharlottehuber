@@ -70,11 +70,11 @@ safety factor for fatigue: 4.22
 
 2. Results from FEM calculation of base design. From the FEM find the maximum normal stress (anywhere) and deflection of the load point.
 
-![Figure 1](assets/images/wrench-figure-1.png)
+![Figure 1]({{ '/assets/images/wrench-figure-1.png' | relative_url }})
 
 Figure 1: maximum normal stress on base case torque wrench
 
-![Figure 2](assets/images/wrench-figure-2.png)
+![Figure 2]({{ '/assets/images/wrench-figure-2.png' | relative_url }})
 
 Figure 2: Max deflection of the point load:
 
