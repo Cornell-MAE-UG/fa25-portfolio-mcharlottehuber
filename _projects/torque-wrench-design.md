@@ -30,6 +30,8 @@ safety factor for fatigue: 4.22
 
 Figure 1: maximum normal dress on base case torque wrench
 
+![photo](/fa25-portfolio-mcharlottehuber/assets/images/wrenchfigure1.pgn)
+
 Figure2: Max deflection of the point load:
 
 5.1.2 Questions
